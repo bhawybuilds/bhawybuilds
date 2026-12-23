@@ -1,4 +1,18 @@
-# 💫 Hi 👋, I'm Bhawya jain
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey,%20I'm%20Bhawya%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineer%20in%20progress%20•%20Building%20real%20things,%20not%20just%20tutorials&descAlignY=55&descSize=18" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=8A2BE2&center=true&vCenter=true&width=600&lines=2nd+Year+Engineering+Student;+AI%2FML+%2B+Aspiring+Data+Analys;Currently+cracking+DSA+%26"alt="Typing SVG" />
+</a>
+
+</div>
+
+<br>
+
+<table align="center">
+<tr>
+<td valign="top" width="55%">
 **Computer Science (Data Science) Undergraduate | Aspiring Data Analys**
 
 Email Me 👉 ✉️ **jainbhawy07@** For Collaboration/Project or Anything Else. 😊😊
